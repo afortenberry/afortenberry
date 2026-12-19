@@ -15,6 +15,7 @@ I help enterprise customers succeed with cloud and conversational AI, and I buil
 | [**portfolio-site**](https://github.com/afortenberry/portfolio-site) | S3 + CloudFront + ACM + Route 53 in Terraform, CI/CD with GitHub Actions and keyless OIDC, least-privilege IAM | ✅ Live |
 | [**photo-auto-tagger**](https://github.com/afortenberry/photo-auto-tagger) | S3 events → Lambda → Rekognition → DynamoDB, serverless image labeling with unit tests | ✅ Live |
 | [**maintenance-chatbot**](https://github.com/afortenberry/maintenance-chatbot) | Amazon Lex V2 conversational AI: intents, custom slots, confirmation, Lambda fulfillment, DynamoDB tickets | ✅ Live |
+| [**ask-alvin-assistant**](https://github.com/afortenberry/ask-alvin-assistant) | Generative AI on Amazon Bedrock: grounded answers about my background, safe fallback, prompt guardrails, throttled serverless API ([try it](https://alvinfortenberry.com)) | ✅ Live |
 | **AWS cost & health checker** | Python/boto3 scanner for idle and risky resources, FinOps automation | 🔨 Building |
 
 ### 🧰 Toolkit
