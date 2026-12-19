@@ -13,7 +13,7 @@ I help enterprise customers succeed with cloud and conversational AI, and I buil
 | Project | What it shows | Status |
 |---|---|---|
 | [**portfolio-site**](https://github.com/afortenberry/portfolio-site) | S3 + CloudFront + ACM + Route 53 in Terraform, CI/CD with GitHub Actions and keyless OIDC, least-privilege IAM | ✅ Live |
-| **Listing photo auto-tagger** | S3 events → Lambda → Rekognition → DynamoDB, serverless image labeling | 🔨 Building |
+| [**photo-auto-tagger**](https://github.com/afortenberry/photo-auto-tagger) | S3 events → Lambda → Rekognition → DynamoDB, serverless image labeling with unit tests | ✅ Live |
 | **Maintenance request chatbot** | Amazon Lex + Lambda conversational AI with ticket creation | 🔨 Building |
 | **AWS cost & health checker** | Python/boto3 scanner for idle and risky resources, FinOps automation | 🔨 Building |
 
