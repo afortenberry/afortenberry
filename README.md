@@ -1,29 +1,30 @@
-<h1>Hi, I'm Alvin!
-With 9 years of experience in IT, I am now re-entering the field with a focused shift toward Cyber Security. After taking a year to fully immerse myself in entrepreneurship by building and expanding my own Mobile Gaming business, I am excited to transition my expertise and passion into the Cyber Security space. As I return to the tech industry, I am eager to apply my diverse IT background and broaden my skills in this critical and fast-evolving field. </h1>
+## Hi, I'm Alvin 👋
 
-<h2>👨‍💻 Cyber Security Projects:</h2>
+**Technical Account Manager & AWS Certified Solutions Architect** · Atlanta, GA
 
+I help enterprise customers succeed with cloud and conversational AI, and I build what I talk about. I have 10+ years across AWS managed services, cloud migrations, infrastructure as code and security. Today I lead conversational AI implementations for enterprise clients at a property-management SaaS company.
 
+🎯 **Open to Technical Account Manager roles in cloud and enterprise software.**
 
-<h2>📺 YouTube Videos</h2>
+🌐 **Portfolio:** [alvinfortenberry.com](https://alvinfortenberry.com) &nbsp;·&nbsp; 💼 **LinkedIn:** [alvin-fortenberry](https://www.linkedin.com/in/alvin-fortenberry-22594b44/)
 
+### 🚀 Projects
 
+| Project | What it shows | Status |
+|---|---|---|
+| [**portfolio-site**](https://github.com/afortenberry/portfolio-site) | S3 + CloudFront + ACM + Route 53 in Terraform, CI/CD with GitHub Actions and keyless OIDC, least-privilege IAM | ✅ Live |
+| **Listing photo auto-tagger** | S3 events → Lambda → Rekognition → DynamoDB, serverless image labeling | 🔨 Building |
+| **Maintenance request chatbot** | Amazon Lex + Lambda conversational AI with ticket creation | 🔨 Building |
+| **AWS cost & health checker** | Python/boto3 scanner for idle and risky resources, FinOps automation | 🔨 Building |
 
-<h2> 🤳 Connect with me:</h2>
+### 🧰 Toolkit
 
+`AWS` `Terraform` `Python` `PowerShell` `IAM` `CloudFront` `Lambda` `CloudWatch` `AWS MGN` `GitHub Actions` `Conversational AI`
 
+### 📜 Certifications
 
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AWS Certified Solutions Architect – Associate · CompTIA Security+ · ITIL v3 Foundation
 
-Here are some ideas to get you started:
+### 💬 Ask me about
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Cloud cost optimization · IAM and least privilege · AWS migrations · Rolling out AI to enterprise customers
