@@ -23,7 +23,7 @@ I help enterprise customers succeed with cloud and conversational AI, and I buil
 
 ### 📜 Certifications
 
-AWS Certified Solutions Architect – Associate · CompTIA Security+ · ITIL v3 Foundation
+[AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/860bc356-7148-43b7-bdc4-cc104b8df105/public_url) · [CompTIA Security+](https://www.credly.com/badges/e4ea615d-af48-4ca1-bacf-68f49cea337d/public_url) · ITIL v3 Foundation
 
 ### 💬 Ask me about
 
